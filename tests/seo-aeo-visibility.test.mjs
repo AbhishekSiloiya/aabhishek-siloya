@@ -12,6 +12,7 @@ const servicePages = [
 ];
 
 const essays = [
+  'ai-doesnt-get-tired-your-people-do.html',
   'the-new-household-economy.html',
   'the-middle-class-ladder-is-being-repriced.html',
   'who-gets-to-live-in-the-ai-economy.html',

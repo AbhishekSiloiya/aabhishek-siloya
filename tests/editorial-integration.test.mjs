@@ -5,6 +5,7 @@ import test from 'node:test';
 const read = (path) => fs.readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
 
 const articles = [
+  'ai-doesnt-get-tired-your-people-do.html',
   'the-new-household-economy.html',
   'the-middle-class-ladder-is-being-repriced.html',
   'who-gets-to-live-in-the-ai-economy.html',
