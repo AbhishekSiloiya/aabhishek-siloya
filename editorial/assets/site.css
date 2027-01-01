@@ -8,7 +8,7 @@ html{scroll-behavior:smooth}
 .site-frame{margin:0 auto;padding:18px 0 42px;width:min(1260px,calc(100% - 36px))}
 .section-label,.entry-label{color:var(--salon-gold-soft);font-size:10px;font-weight:600;letter-spacing:.24em;line-height:1.5;margin:0;text-transform:uppercase}
 .cover,.curated-feature,.salon-note,.host-section{border:1px solid var(--salon-line);box-shadow:var(--salon-shadow);overflow:hidden;position:relative}
-.cover{background:linear-gradient(125deg,rgba(8,7,5,.84),rgba(18,13,10,.7)),url('./images/unsplash/1513635269975-59663e0ac1ad.jpg') center/cover;min-height:min(610px,calc(100svh - 116px));margin-bottom:18px}
+.cover{background:linear-gradient(125deg,rgba(8,7,5,.84),rgba(18,13,10,.7)),url('./issue07/night.jpg') center/cover;min-height:min(610px,calc(100svh - 116px));margin-bottom:18px}
 .cover-backdrop{background:radial-gradient(circle at 70% 26%,rgba(184,138,74,.2),transparent 20%),linear-gradient(180deg,rgba(9,8,6,.2),rgba(9,8,6,.8));inset:0;position:absolute}
 .cover-grid{align-items:center;display:grid;gap:clamp(26px,4vw,54px);grid-template-columns:minmax(0,1.04fr) minmax(340px,.76fr);min-height:min(610px,calc(100svh - 116px));padding:clamp(30px,4vw,56px);position:relative;z-index:1}
 .cover-copy{max-width:720px}
